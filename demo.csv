@@ -1,0 +1,3 @@
+sku,on_hand,daily_demand,lead_days,buffer
+CABLE,12,5,3,4
+ADAPTER,10,2,4,2
